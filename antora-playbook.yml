@@ -1,7 +1,7 @@
 site:
   title: ThoughtSpot Documentation
-  url: https://docs-test-thoughtspot.vercel.app
-  start_page: 1.0.0.as@agentspot::index.adoc
+  url: https://test-docs-thoughtspot-com.vercel.app
+  start_page: agentspot::index.adoc
 # urls:
 #  html_extension_style: indexify
 content:
