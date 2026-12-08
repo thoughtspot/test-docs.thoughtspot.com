@@ -1,47 +1,40 @@
 site:
   title: ThoughtSpot Documentation
   url: https://docs-test-thoughtspot.vercel.app
-  start_page: home::index.adoc
+  start_page: 1.0.0.as@agentspot::index.adoc
+# urls:
+#  html_extension_style: indexify
 content:
   sources:
-  # embedding empty credentials in the URL disables the Edit this Page link for any page created from this repository
-  - url: .
-    branches: HEAD
-    start_path: home
-  - url: git@github.com:thoughtspot/thoughtspot-docs.git
-    branches: ['6.3']
-    start_path: software/
-  - url: git@github.com:thoughtspot/thoughtspot-docs.git
-    branches: ['26.6.0.cl-ia']
-    start_path: cloud/
-  - url: git@github.com:thoughtspot/thoughtspot-docs.git
-    branches: ['seekwell']
-    start_path: seekwell/
-  - url: git@github.com:thoughtspot/visual-embed-sdk.git
-    branches: ['7.1.1-sw-docs', '7.2-sw-docs']
-    start_path: docs/software
-#urls:
-#  latest_version_segment_strategy: redirect:to
-#  latest_version_segment: latest
+    - url: .
+      branches: HEAD
+      start_path: home
+    - url: git@github.com:thoughtspot/thoughtspot-docs.git
+      # AgentSpot branch
+      branches: [ '1.0.0.as']
+      start_path: agentspot/
 ui:
   bundle:
     # url: https://gitlab.com/antora/antora-ui-default/-/jobs/artifacts/master/raw/build/ui-bundle.zip?job=bundle-stable
     url: ui-bundle/ui2-bundle.zip
   supplemental_files:
-  - path: .nojekyll
-  - path: ui.yml
-    contents: "static_files: [ .nojekyll ]"
-    snapshot: true
+    - path: .nojekyll
+    - path: ui.yml
+      contents: "static_files: [ .nojekyll ]"
+      snapshot: true
 asciidoc:
   attributes:
     #software: true
     #cloud: false
     page-company: ThoughtSpot
     tabs: tabs
-    seekwell: SeekWell
     support-url: https://community.thoughtspot.com/customers/s/contactsupport[ThoughtSpot Support^]
+    seekwell: SeekWell
+    home-test: ''
+    cl-subscription-agreement: https://www.thoughtspot.com/legal/thoughtspot-cloud-subscription-agreement[subscription agreement^]
   extensions:
     - '@asciidoctor/tabs'
+    - './lib/accordion-block.js'
 output:
   clean: true
   dir: build/

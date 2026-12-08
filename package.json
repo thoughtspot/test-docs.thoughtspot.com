@@ -8,10 +8,10 @@
     "antora": "^3.1.10"
   },
   "dependencies": {
-    "@antora/pdf-extension": "^1.0.0-alpha.11",
     "@asciidoctor/tabs": "^1.0.0-beta.6",
-    "js-yaml": "^5.2.1",
-    "particles.js": "^2.0.0",
-    "picomatch": "^4.0.5"
+    "particles.js": "^2.0.0"
   }
 }
+
+
+
