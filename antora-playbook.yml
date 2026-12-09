@@ -11,7 +11,7 @@ content:
       start_path: home
     - url: git@github.com:thoughtspot/thoughtspot-docs.git
       # AgentSpot branch
-      branches: [ '1.0.0.as']
+      branches: [ '1.0.0.as-test']
       start_path: agentspot/
 ui:
   bundle:
